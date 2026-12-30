@@ -1,16 +1,13 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>jnmorry — Heavyweight Street Drop 01</title>
-<!-- Tailwind CSS -->
 <script src="https://cdn.tailwindcss.com"></script>
-<!-- Google Fonts: Inter & Space Grotesk for edgy streetwear typography -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-
 <script>
 tailwind.config = {
 theme: {
@@ -32,14 +29,12 @@ redHover: '#dc2626',
 }
 }
 </script>
-
 <style>
 body {
 background-color: #0a0a0a;
 color: #ffffff;
 overflow-x: hidden;
 }
-/* Custom Scrollbar */
 ::-webkit-scrollbar {
 width: 8px;
 }
@@ -53,11 +48,9 @@ border-radius: 4px;
 ::-webkit-scrollbar-thumb:hover {
 background: #b91c1c;
 }
-/* Smooth view transition for Tee mockup */
 .tee-view-transition {
 transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
-/* Distressed noise overlay effect */
 .bg-noise {
 background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
 background-size: 24px 24px;
@@ -66,23 +59,17 @@ background-size: 24px 24px;
 </head>
 <body class="bg-brand-black text-white font-sans antialiased selection:bg-brand-red selection:text-white">
 
-<!-- Sticky Navigation Bar -->
 <header class="sticky top-0 z-40 w-full bg-brand-black/85 backdrop-blur-md border-b border-brand-border">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-<!-- Brand Logo -->
 <a href="#" class="font-display font-bold text-xl tracking-widest uppercase flex items-center gap-2 group">
 <span class="w-2.5 h-2.5 rounded-full bg-brand-red group-hover:animate-ping"></span>
-jnmorry <span class="text-brand-red">//</span> 
+jnmorry <span class="text-brand-red">//</span>
 </a>
-
-<!-- Desktop Navigation Links -->
 <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-[0.2em] uppercase text-neutral-400">
 <a href="#shop" class="hover:text-white transition-colors">Shop</a>
 <a href="#lookbook" class="hover:text-white transition-colors">Lookbook</a>
 <a href="#details" class="hover:text-white transition-colors">Details</a>
 </nav>
-
-<!-- Cart Icon Trigger -->
 <button id="cart-toggle-btn" class="relative p-2 text-neutral-300 hover:text-white transition-colors flex items-center gap-2 rounded-lg hover:bg-neutral-900" aria-label="Open Cart">
 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
 <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
@@ -93,26 +80,20 @@ jnmorry <span class="text-brand-red">//</span>
 </div>
 </header>
 
-<!-- Hero Section -->
 <section class="relative min-h-[82vh] flex items-center justify-center bg-noise border-b border-brand-border overflow-hidden px-4">
-<!-- Subtle Red Glow Accent -->
 <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-red/15 rounded-full blur-[120px] pointer-events-none"></div>
-
 <div class="relative z-10 max-w-4xl mx-auto text-center space-y-6">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-border bg-brand-surface text-[11px] font-semibold tracking-[0.25em] uppercase text-neutral-300">
 <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-Limited Release &bull; 
+Limited Release &bull;
 </div>
-
 <h1 class="font-display font-black text-5xl sm:text-7xl md:text-8xl tracking-tighter uppercase leading-[0.95]">
 Heavyweight <br>
 <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-neutral-300 to-brand-red">Street Drop 01</span>
 </h1>
-
 <p class="text-neutral-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
 240 GSM boxy oversized tee featuring a distressed red-and-silver bicycle graphic. Micro chest hit on the front. Full-scale print across the back.
 </p>
-
 <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
 <a href="#shop" class="w-full sm:w-auto px-8 py-4 bg-white text-black font-bold text-xs tracking-[0.2em] uppercase rounded-lg hover:bg-brand-red hover:text-white transition-all duration-300 shadow-lg hover:shadow-brand-red/25">
 Shop Now — 249 DH
@@ -124,21 +105,15 @@ View Specs
 </div>
 </section>
 
-<!-- Interactive Product Showcase Section -->
-<section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+<section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 space-y-16">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
-<!-- Left Column: Interactive Tee Mockup Viewer -->
 <div class="lg:col-span-7 space-y-6">
 <div class="relative bg-brand-surface border border-brand-border rounded-2xl p-6 sm:p-10 flex flex-col items-center justify-center min-h-[460px] sm:min-h-[540px] overflow-hidden">
-<!-- View Tag -->
 <div class="absolute top-4 left-4 px-3 py-1 bg-black/60 backdrop-blur border border-brand-border rounded-md text-[10px] font-bold tracking-[0.2em] uppercase text-neutral-400">
 <span id="view-label">Front View</span>
 </div>
-
-<!-- Stylized SVG T-Shirt Mockup Container -->
 <div id="tee-mockup-wrapper" class="w-full max-w-[380px] tee-view-transition">
-<!-- FRONT VIEW SVG -->
 <svg id="tee-front-svg" viewBox="0 0 400 440" class="w-full h-auto drop-shadow-[0_20px_35px_rgba(0,0,0,0.8)]">
 <defs>
 <linearGradient id="fabricGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -152,28 +127,17 @@ View Specs
 <stop offset="100%" stop-color="#7f1d1d"/>
 </linearGradient>
 </defs>
-<!-- T-Shirt Body (Oversized Boxy Fit) -->
 <path d="M125 35 C160 65, 240 65, 275 35 L365 85 L395 180 L320 205 L310 155 L310 415 L90 415 L90 155 L80 205 L5 180 L35 85 Z" fill="url(#fabricGrad)" stroke="#2a2a2a" stroke-width="2"/>
-<!-- Ribbed Collar -->
 <path d="M125 35 C160 72, 240 72, 275 35 C250 48, 150 48, 125 35 Z" fill="#0d0d0d" stroke="#2f2f2f" stroke-width="1.5"/>
-<!-- Small Fabric Folds -->
 <path d="M110 180 Q130 220 115 260" stroke="#222" stroke-width="2" fill="none" opacity="0.5"/>
 <path d="M290 180 Q270 220 285 260" stroke="#222" stroke-width="2" fill="none" opacity="0.5"/>
-
-<!-- Small Left Chest Bicycle Graphic (Viewer's Right) -->
 <g transform="translate(225, 118) scale(0.32) rotate(-18)">
-<!-- Distressed Red/Silver Stylized Bicycle -->
-<!-- Front & Rear Wheels -->
 <circle cx="45" cy="95" r="32" fill="none" stroke="url(#bikeRedSilver)" stroke-width="7" stroke-dasharray="18 3 12 2"/>
 <circle cx="155" cy="95" r="32" fill="none" stroke="url(#bikeRedSilver)" stroke-width="7" stroke-dasharray="14 2 20 3"/>
-<!-- Frame -->
 <path d="M45 95 L90 45 L140 45 L155 95 L95 95 Z M90 45 L95 95 M140 45 L132 25 L152 25" fill="none" stroke="url(#bikeRedSilver)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<!-- White Distressed Saddle -->
 <path d="M72 36 Q90 32 108 40 L98 46 L78 44 Z" fill="#e5e7eb"/>
 </g>
 </svg>
-
-<!-- BACK VIEW SVG (Hidden by default) -->
 <svg id="tee-back-svg" viewBox="0 0 400 440" class="w-full h-auto drop-shadow-[0_20px_35px_rgba(0,0,0,0.8)] hidden">
 <defs>
 <linearGradient id="fabricGradBack" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -188,79 +152,37 @@ View Specs
 <stop offset="100%" stop-color="#52525b"/>
 </linearGradient>
 </defs>
-<!-- T-Shirt Back Body -->
 <path d="M125 35 C160 50, 240 50, 275 35 L365 85 L395 180 L320 205 L310 155 L310 415 L90 415 L90 155 L80 205 L5 180 L35 85 Z" fill="url(#fabricGradBack)" stroke="#2a2a2a" stroke-width="2"/>
-<!-- High Back Collar -->
 <path d="M125 35 C160 56, 240 56, 275 35" fill="none" stroke="#2f2f2f" stroke-width="3"/>
-
-<!-- Large Center Back Distressed Bicycle Graphic -->
 <g transform="translate(88, 128) scale(1.08) rotate(-22, 100, 75)">
-<!-- Distressed Splatter / Grain Lines -->
 <path d="M20 130 L40 120 M160 120 L185 135 M95 30 L105 18" stroke="#b91c1c" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
-<!-- Wheels -->
 <circle cx="45" cy="95" r="34" fill="none" stroke="url(#bikeRedSilverBack)" stroke-width="8" stroke-dasharray="22 3 16 2 10 3"/>
 <circle cx="45" cy="95" r="24" fill="none" stroke="#71717a" stroke-width="1.5" stroke-dasharray="4 6"/>
 <circle cx="155" cy="95" r="34" fill="none" stroke="url(#bikeRedSilverBack)" stroke-width="8" stroke-dasharray="18 2 24 4 12 2"/>
 <circle cx="155" cy="95" r="24" fill="none" stroke="#71717a" stroke-width="1.5" stroke-dasharray="4 6"/>
-<!-- Frame -->
 <path d="M45 95 L90 42 L142 42 L155 95 L96 95 Z M90 42 L96 95 M142 42 L132 22 L156 22" fill="none" stroke="url(#bikeRedSilverBack)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-<!-- Metallic Handlebar Highlights -->
 <path d="M132 22 L156 22" stroke="#f4f4f5" stroke-width="3" stroke-linecap="round"/>
-<!-- White Distressed Saddle -->
 <path d="M68 33 Q88 28 110 38 L99 45 L75 43 Z" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
-<!-- Subtle Drip Accent -->
 <path d="M115 95 L115 110 M122 95 L122 103 M62 95 L62 108" stroke="#b91c1c" stroke-width="2.5" stroke-linecap="round"/>
 </g>
 </svg>
 </div>
-
-<!-- Toggle Controls (Front / Back) -->
 <div class="mt-8 flex items-center gap-2 p-1 bg-black border border-brand-border rounded-xl">
-<button id="btn-front-view" class="px-5 py-2.5 text-xs font-bold tracking-widest uppercase rounded-lg bg-white text-black transition-all">
-Front View
-</button>
-<button id="btn-back-view" class="px-5 py-2.5 text-xs font-bold tracking-widest uppercase rounded-lg text-neutral-400 hover:text-white transition-all">
-Back View
-</button>
+<button id="btn-front-view" class="px-5 py-2.5 text-xs font-bold tracking-widest uppercase rounded-lg bg-white text-black transition-all">Front View</button>
+<button id="btn-back-view" class="px-5 py-2.5 text-xs font-bold tracking-widest uppercase rounded-lg text-neutral-400 hover:text-white transition-all">Back View</button>
 </div>
 </div>
-</div>
-<div class="bg-brand-surface p-6 rounded-2xl border border-brand-border space-y-4">
-<!-- Tee Mockup -->
-<div class="tee-mockup-wrapper w-full max-w-[380px] aspect-square relative flex items-center justify-center overflow-hidden.
-<img src=""hcker.png" alt="Hacker Amazigi" class="w-full h-full object-cover">
-
-
-<svg class="tee-front-svg" viewBox="0 0 400 440">
-<!-- Bicycle Graphic -->
-<path d="..." fill-none stroke="currentColor"/>
-</svg>
 </div>
 
-<!-- Info & Actions -->
-<div class="space-y-3">
-<h3 class="text-xl font-bold">Hacker Amazigi Tee</h3>
-<p class="text-sm text-brand-body">Heavyweight 240gsm cotton tee.</p>
-<div class="flex items-center justify-between pt-2">
-<span class="font-bold text-lg text-brand-accent">249 DH</span>
-</div>
-<!-- Add to Cart button, size selector omitted for brevity -->
-</div>
-</div>
-<!-- Right Column: Product Info & Controls -->
 <div class="lg:col-span-5 space-y-8">
 <div class="space-y-3 border-b border-brand-border pb-6">
 <div class="flex items-center justify-between">
 <span class="text-xs font-bold tracking-[0.2em] uppercase text-brand-red">In Stock &bull; Ready to Ship</span>
 <span class="text-xs text-neutral-500 uppercase tracking-widest">SKU: CD-01-BLK</span>
 </div>
-<h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight uppercase">
-Distressed Cycle Tee
-</h2>
+<h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight uppercase">Distressed Cycle Tee</h2>
 <p class="text-2xl font-bold text-white">249 DH <span class="text-xs font-normal text-neutral-500 line-through ml-2">320 DH</span></p>
 </div>
-
-<!-- Size Selector -->
 <div class="space-y-3">
 <div class="flex items-center justify-between">
 <label class="text-xs font-bold tracking-[0.2em] uppercase text-neutral-300">Select Size</label>
@@ -274,47 +196,64 @@ Distressed Cycle Tee
 <button data-size="XL" class="size-btn py-3 rounded-lg border border-brand-border bg-brand-surface text-xs font-bold hover:border-white transition-colors">XL</button>
 </div>
 </div>
-
-<!-- Quantity & Add to Cart -->
 <div class="flex flex-col sm:flex-row gap-4 pt-2">
 <div class="flex items-center justify-between border border-brand-border bg-brand-surface rounded-xl px-4 py-2 sm:w-36">
 <button id="qty-minus" class="w-8 h-8 flex items-center justify-center text-neutral-400 hover:text-white text-lg font-bold transition-colors">-</button>
 <span id="product-qty" class="font-bold text-sm">1</span>
 <button id="qty-plus" class="w-8 h-8 flex items-center justify-center text-neutral-400 hover:text-white text-lg font-bold transition-colors">+</button>
 </div>
-
 <button id="add-to-cart-btn" class="flex-1 py-4 bg-brand-red hover:bg-brand-redHover text-white font-bold text-xs tracking-[0.2em] uppercase rounded-xl transition-all duration-300 shadow-lg shadow-brand-red/20 active:scale-[0.98]">
 Add to Cart — <span id="btn-price">249</span> DH
 </button>
 </div>
-
-<!-- Product Specifications -->
 <div id="details" class="pt-6 border-t border-brand-border space-y-4">
 <h3 class="text-xs font-bold tracking-[0.2em] uppercase text-neutral-300">Product Specifications</h3>
 <ul class="space-y-3 text-sm text-neutral-400">
-<li class="flex items-center gap-3">
-<span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-<span><strong class="text-white">240 GSM</strong> Heavyweight 100% Combed Cotton</span>
-</li>
-<li class="flex items-center gap-3">
-<span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-<span><strong class="text-white">Oversized Boxy Fit</strong> with dropped shoulders</span>
-</li>
-<li class="flex items-center gap-3">
-<span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-<span><strong class="text-white">Distressed Screen Print</strong> in metallic silver & crimson red</span>
-</li>
-<li class="flex items-center gap-3">
-<span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-<span>Pre-shrunk &bull; Cash on Delivery available across Morocco</span>
-</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span><span><strong class="text-white">240 GSM</strong> Heavyweight 100% Combed Cotton</span></li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span><span><strong class="text-white">Oversized Boxy Fit</strong> with dropped shoulders</span></li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span><span><strong class="text-white">Distressed Screen Print</strong> in metallic silver & crimson red</span></li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span><span>Pre-shrunk &bull; Cash on Delivery available across Morocco</span></li>
 </ul>
 </div>
 </div>
 </div>
+
+<!-- Product 2: Hacker Amazigi Tee -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start pt-12 border-t border-brand-border">
+<div class="lg:col-span-7">
+<div class="bg-brand-surface border border-brand-border rounded-2xl p-6 sm:p-10 flex items-center justify-center min-h-[420px] overflow-hidden">
+<img src="hcker.png" alt="Hacker Amazigi Tee" class="w-full max-w-[380px] aspect-square object-cover rounded-xl">
+</div>
+</div>
+<div class="lg:col-span-5 space-y-8">
+<div class="space-y-3 border-b border-brand-border pb-6">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold tracking-[0.2em] uppercase text-brand-red">In Stock &bull; Ready to Ship</span>
+<span class="text-xs text-neutral-500 uppercase tracking-widest">SKU: HK-02-BLK</span>
+</div>
+<h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight uppercase">Hacker Amazigi Tee</h2>
+<p class="text-2xl font-bold text-white">249 DH</p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<label class="text-xs font-bold tracking-[0.2em] uppercase text-neutral-300">Select Size</label>
+<span id="hacker-selected-size-display" class="text-xs text-neutral-400">Size: <strong class="text-white">L</strong></span>
+</div>
+<div class="grid grid-cols-5 gap-2" id="hacker-size-selector">
+<button data-size="XS" class="hacker-size-btn py-3 rounded-lg border border-brand-border bg-brand-surface text-xs font-bold hover:border-white transition-colors">XS</button>
+<button data-size="S" class="hacker-size-btn py-3 rounded-lg border border-brand-border bg-brand-surface text-xs font-bold hover:border-white transition-colors">S</button>
+<button data-size="M" class="hacker-size-btn py-3 rounded-lg border border-brand-border bg-brand-surface text-xs font-bold hover:border-white transition-colors">M</button>
+<button data-size="L" class="hacker-size-btn py-3 rounded-lg border-white bg-white text-black text-xs font-bold transition-colors">L</button>
+<button data-size="XL" class="hacker-size-btn py-3 rounded-lg border border-brand-border bg-brand-surface text-xs font-bold hover:border-white transition-colors">XL</button>
+</div>
+</div>
+<button id="hacker-add-to-cart-btn" class="w-full py-4 bg-brand-red hover:bg-brand-redHover text-white font-bold text-xs tracking-[0.2em] uppercase rounded-xl transition-all duration-300 shadow-lg shadow-brand-red/20 active:scale-[0.98]">
+Add to Cart — 249 DH
+</button>
+</div>
+</div>
 </section>
 
-<!-- Lookbook / Aesthetic Banner -->
 <section id="lookbook" class="border-t border-brand-border bg-brand-surface py-16 px-4">
 <div class="max-w-7xl mx-auto text-center space-y-4">
 <p class="text-xs font-bold tracking-[0.3em] uppercase text-brand-red">Lookbook // 01</p>
@@ -339,16 +278,13 @@ Add to Cart — <span id="btn-price">249</span> DH
 </div>
 </section>
 
-<!-- Footer -->
 <footer class="border-t border-brand-border py-8 px-4 text-center text-xs text-neutral-500 uppercase tracking-widest">
 &copy; 2027 jnmorry // . All Rights Reserved.
 </footer>
 
-<!-- Slide-Out Shopping Cart Drawer -->
 <div id="cart-backdrop" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
 
 <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-brand-surface border-l border-brand-border z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
-<!-- Drawer Header -->
 <div class="p-6 border-b border-brand-border flex items-center justify-between">
 <h3 class="font-display font-bold text-lg tracking-wider uppercase flex items-center gap-2">
 Your Cart <span id="drawer-count" class="text-brand-red">(0)</span>
@@ -359,13 +295,7 @@ Your Cart <span id="drawer-count" class="text-brand-red">(0)</span>
 </svg>
 </button>
 </div>
-
-<!-- Cart Items Container -->
-<div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
-<!-- Empty state injected by JS -->
-</div>
-
-<!-- Drawer Footer -->
+<div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
 <div class="p-6 border-t border-brand-border bg-black/40 space-y-4">
 <div class="flex items-center justify-between text-sm">
 <span class="text-neutral-400 uppercase tracking-widest">Subtotal</span>
@@ -378,7 +308,6 @@ Order Now
 </div>
 </aside>
 
-<!-- Order Confirmation Modal -->
 <div id="order-modal" class="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
 <div class="bg-zinc-900 border border-zinc-700/50 rounded-2xl max-w-sm w-full p-6 text-center space-y-4 shadow-2xl">
 <div class="w-12 h-12 mx-auto rounded-full bg-red-500/20 border border-red-500/50 flex items-center justify-center text-red-500">
@@ -386,42 +315,31 @@ Order Now
 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
 </svg>
 </div>
-
 <h3 class="font-bold text-2xl uppercase tracking-wider text-white">Order Confirmed!</h3>
-
 <div class="space-y-3">
 <input type="text" id="customerName" value="" placeholder="Full Name" class="w-full bg-black/50 border border-zinc-700 p-3 text-white rounded-xl focus:outline-none focus:border-red-500">
 <input type="tel" id="customerPhone" placeholder="Phone Number" class="w-full bg-black/50 border border-zinc-700 p-3 text-white rounded-xl focus:outline-none focus:border-red-500">
 <input type="text" id="customerCity" placeholder="Your City" class="w-full bg-black/50 border border-zinc-700 p-3 text-white rounded-xl focus:outline-none focus:border-red-500">
-
-<button id="submitOrderBtn" class="w-full bg-red-600 text-white font-bold py-3 mt-2 rounded-xl hover:bg-red-700 transition">
-Order Now
-</button>
+<button id="submitOrderBtn" class="w-full bg-red-600 text-white font-bold py-3 mt-2 rounded-xl hover:bg-red-700 transition">Order Now</button>
 </div>
-
 <p class="text-xs text-neutral-400">
 Thank you for copping from <strong class="text-white">jnmorry // </strong>. Your order has been simulated and registered.
 </p>
-
 <button id="close-modal-btn" class="w-full py-2.5 bg-zinc-800 text-white font-bold text-xs tracking-[0.2em] uppercase rounded-xl hover:bg-zinc-700 transition">
 Continue Shopping
 </button>
 </div>
 </div>
 
-<!-- JavaScript Logic -->
 <script>
 let cart = [];
 (function() {
-    const DELIVERY_FEE = 35;
-
-
+const DELIVERY_FEE = 35;
 const PRODUCT_PRICE = 249;
 let selectedSize = 'L';
 let selectedQty = 1;
+let hackerSelectedSize = 'L';
 
-
-// DOM Elements
 const btnFrontView = document.getElementById('btn-front-view');
 const btnBackView = document.getElementById('btn-back-view');
 const teeFrontSvg = document.getElementById('tee-front-svg');
@@ -430,6 +348,10 @@ const viewLabel = document.getElementById('view-label');
 
 const sizeButtons = document.querySelectorAll('.size-btn');
 const sizeDisplay = document.getElementById('selected-size-display');
+
+const hackerSizeButtons = document.querySelectorAll('.hacker-size-btn');
+const hackerSizeDisplay = document.getElementById('hacker-selected-size-display');
+const hackerAddToCartBtn = document.getElementById('hacker-add-to-cart-btn');
 
 const qtyMinus = document.getElementById('qty-minus');
 const qtyPlus = document.getElementById('qty-plus');
@@ -450,7 +372,6 @@ const checkoutBtn = document.getElementById('checkout-btn');
 const orderModal = document.getElementById('order-modal');
 const closeModalBtn = document.getElementById('close-modal-btn');
 
-// 1. Front / Back View Toggle
 function switchView(view) {
 if (view === 'front') {
 teeFrontSvg.classList.remove('hidden');
@@ -470,7 +391,6 @@ btnFrontView.className = 'px-5 py-2.5 text-xs font-bold tracking-widest uppercas
 btnFrontView.addEventListener('click', () => switchView('front'));
 btnBackView.addEventListener('click', () => switchView('back'));
 
-// 2. Size Selection
 sizeButtons.forEach(btn => {
 btn.addEventListener('click', () => {
 selectedSize = btn.getAttribute('data-size');
@@ -482,7 +402,17 @@ btn.className = 'size-btn py-3 rounded-lg border-white bg-white text-black text-
 });
 });
 
-// 3. Quantity Controls
+hackerSizeButtons.forEach(btn => {
+btn.addEventListener('click', () => {
+hackerSelectedSize = btn.getAttribute('data-size');
+hackerSizeDisplay.innerHTML = `Size: <strong class="text-white">${hackerSelectedSize}</strong>`;
+hackerSizeButtons.forEach(b => {
+b.className = 'hacker-size-btn py-3 rounded-lg border border-brand-border bg-brand-surface text-xs font-bold hover:border-white transition-colors';
+});
+btn.className = 'hacker-size-btn py-3 rounded-lg border-white bg-white text-black text-xs font-bold transition-colors';
+});
+});
+
 function updateProductQtyUI() {
 productQtyEl.textContent = selectedQty;
 btnPriceEl.textContent = (selectedQty * PRODUCT_PRICE).toLocaleString();
@@ -502,7 +432,6 @@ updateProductQtyUI();
 }
 });
 
-// 4. Cart Drawer Open/Close
 function openCart() {
 cartBackdrop.classList.remove('hidden');
 setTimeout(() => cartBackdrop.classList.remove('opacity-0'), 10);
@@ -519,11 +448,10 @@ cartToggleBtn.addEventListener('click', openCart);
 cartCloseBtn.addEventListener('click', closeCart);
 cartBackdrop.addEventListener('click', closeCart);
 
-// 5. Render Cart Items
 function renderCart() {
 const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
 const subtotal = cart.reduce((sum, item) => sum + (item.qty * item.price), 0);
-const deliveryFee = subtotal > 600 ? 0 : 35;
+const deliveryFee = subtotal > 600 ? 0 : DELIVERY_FEE;
 const total = subtotal + deliveryFee;
 cartBadge.textContent = totalItems;
 drawerCount.textContent = `(${totalItems})`;
@@ -563,7 +491,6 @@ cartItemsContainer.innerHTML = cart.map((item, idx) => `
 `).join('');
 }
 
-// Global handlers for cart item controls
 window.updateCartItemQty = function(index, delta) {
 cart[index].qty += delta;
 if (cart[index].qty <= 0) {
@@ -577,9 +504,8 @@ cart.splice(index, 1);
 renderCart();
 };
 
-// Add to Cart Action
 addToCartBtn.addEventListener('click', () => {
-const existingIndex = cart.findIndex(item => item.size === selectedSize);
+const existingIndex = cart.findIndex(item => item.name === 'Distressed Cycle Tee' && item.size === selectedSize);
 if (existingIndex > -1) {
 cart[existingIndex].qty += selectedQty;
 } else {
@@ -594,12 +520,26 @@ renderCart();
 openCart();
 });
 
-// Checkout Simulation
+hackerAddToCartBtn.addEventListener('click', () => {
+const existingIndex = cart.findIndex(item => item.name === 'Hacker Amazigi Tee' && item.size === hackerSelectedSize);
+if (existingIndex > -1) {
+cart[existingIndex].qty += 1;
+} else {
+cart.push({
+name: 'Hacker Amazigi Tee',
+size: hackerSelectedSize,
+qty: 1,
+price: PRODUCT_PRICE
+});
+}
+renderCart();
+openCart();
+});
+
 checkoutBtn.addEventListener('click', () => {
 if (cart.length === 0) return;
 closeCart();
 orderModal.classList.remove('hidden');
-
 renderCart();
 });
 
@@ -607,10 +547,10 @@ closeModalBtn.addEventListener('click', () => {
 orderModal.classList.add('hidden');
 });
 
-// Initial render
 renderCart();
 })();
-</script><script>
+</script>
+<script>
 document.getElementById('submitOrderBtn').addEventListener('click', function() {
 const name = document.getElementById('customerName').value;
 const phone = document.getElementById('customerPhone').value;
