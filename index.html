@@ -225,7 +225,28 @@ Back View
 </div>
 </div>
 </div>
+<div class="bg-brand-surface p-6 rounded-2xl border border-brand-border space-y-4">
+<!-- Tee Mockup -->
+<div class="tee-mockup-wrapper w-full max-w-[380px] aspect-square relative flex items-center justify-center overflow-hidden.
+<img src=""hcker.png" alt="Hacker Amazigi" class="w-full h-full object-cover">
 
+
+<svg class="tee-front-svg" viewBox="0 0 400 440">
+<!-- Bicycle Graphic -->
+<path d="..." fill-none stroke="currentColor"/>
+</svg>
+</div>
+
+<!-- Info & Actions -->
+<div class="space-y-3">
+<h3 class="text-xl font-bold">Hacker Amazigi Tee</h3>
+<p class="text-sm text-brand-body">Heavyweight 240gsm cotton tee.</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-bold text-lg text-brand-accent">249 DH</span>
+</div>
+<!-- Add to Cart button, size selector omitted for brevity -->
+</div>
+</div>
 <!-- Right Column: Product Info & Controls -->
 <div class="lg:col-span-5 space-y-8">
 <div class="space-y-3 border-b border-brand-border pb-6">
@@ -390,6 +411,7 @@ Continue Shopping
 
 <!-- JavaScript Logic -->
 <script>
+let cart = [];
 (function() {
     const DELIVERY_FEE = 35;
 
@@ -397,7 +419,7 @@ Continue Shopping
 const PRODUCT_PRICE = 249;
 let selectedSize = 'L';
 let selectedQty = 1;
-let cart = [];
+
 
 // DOM Elements
 const btnFrontView = document.getElementById('btn-front-view');
@@ -577,7 +599,7 @@ checkoutBtn.addEventListener('click', () => {
 if (cart.length === 0) return;
 closeCart();
 orderModal.classList.remove('hidden');
-cart = [];
+
 renderCart();
 });
 
@@ -602,7 +624,7 @@ return;
 fetch('https://formspree.io/f/xoewrojv', {
 method: 'POST',
 headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify({ name, phone, city })
+body: JSON.stringify({ name, phone, city, cart })
 });
 alert('Order confirmed! Thank you');
 document.getElementById('order-modal').classList.add('hidden');
